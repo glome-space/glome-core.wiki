@@ -1,6 +1,8 @@
 ### Release
 >mvn clean deploy
+>mvn versions:set -DnewVersion=1.0.1
 >mvn clean deploy -P release
+>mvn versions:set -DnewVersion=1.0.1-SNAPSHOT
 
 Deploy snapshot artifacts into repository https://oss.sonatype.org/content/repositories/snapshots
 
