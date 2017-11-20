@@ -8,7 +8,7 @@
 
 >mvn versions:set -DnewVersion=1.0.1
 
-### Deploy release artifacts into the staging repository https://oss.sonatype.org/#stagingRepositories
+### Deploy release artifacts into the staging repository https://oss.sonatype.org/#nexus-search;quick~glome
 
 >mvn clean deploy -P release
 
