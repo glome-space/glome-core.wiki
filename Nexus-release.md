@@ -8,6 +8,10 @@
 
 >mvn versions:set -DnewVersion=1.0.1
 
+>git commit
+
+Visit https://github.com/glome-space/glome-core/tags to create release
+
 #### Deploy release artifacts into the staging repository https://oss.sonatype.org/#nexus-search;quick~glome
 
 >mvn clean deploy -P release
