@@ -8,7 +8,7 @@
 
 >mvn versions:set -DnewVersion=1.0.1
 
-### Deploy release artifacts into the staging repository https://oss.sonatype.org/service/local/staging/deploy/maven2/space/glome/
+### Deploy release artifacts into the staging repository https://oss.sonatype.org/#stagingRepositories
 
 >mvn clean deploy -P release
 
@@ -16,9 +16,9 @@
 
 >mvn versions:set -DnewVersion=1.0.1-SNAPSHOT
 
-### Download snapshot and release artifacts from group https://oss.sonatype.org/content/groups/public
+### Download snapshot and release artifacts from group https://oss.sonatype.org/content/groups/public/space/glome/
 
-###  Download snapshot, release and staged artifacts from staging group https://oss.sonatype.org/content/groups/staging
+###  Download snapshot, release and staged artifacts from staging group https://oss.sonatype.org/content/groups/staging/space/glome/
 
 
 Navigate to https://oss.sonatype.org/#stagingRepositories to close
