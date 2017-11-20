@@ -1,6 +1,6 @@
 ## Release
 
-### Deploy snapshot artifacts into repository https://oss.sonatype.org/content/repositories/snapshots/space/glome/
+#### Deploy snapshot artifacts into repository https://oss.sonatype.org/content/repositories/snapshots/space/glome/
 
 >mvn clean deploy
 
@@ -8,17 +8,17 @@
 
 >mvn versions:set -DnewVersion=1.0.1
 
-### Deploy release artifacts into the staging repository https://oss.sonatype.org/#nexus-search;quick~glome
+#### Deploy release artifacts into the staging repository https://oss.sonatype.org/#nexus-search;quick~glome
 
 >mvn clean deploy -P release
 
-### Start new version
+#### Start new version
 
 >mvn versions:set -DnewVersion=1.0.2-SNAPSHOT
 
-### Download snapshot and release artifacts from group https://oss.sonatype.org/content/groups/public/space/glome/
+#### Download snapshot and release artifacts from group https://oss.sonatype.org/content/groups/public/space/glome/
 
-###  Download snapshot, release and staged artifacts from staging group https://oss.sonatype.org/content/groups/staging/space/glome/
+####  Download snapshot, release and staged artifacts from staging group https://oss.sonatype.org/content/groups/staging/space/glome/
 
 ## Signature
 http://central.sonatype.org/pages/working-with-pgp-signatures.html
