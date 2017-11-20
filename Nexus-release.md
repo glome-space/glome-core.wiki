@@ -20,9 +20,6 @@
 
 ###  Download snapshot, release and staged artifacts from staging group https://oss.sonatype.org/content/groups/staging/space/glome/
 
-
-Navigate to https://oss.sonatype.org/#stagingRepositories to close
-
 ## Signature
 http://central.sonatype.org/pages/working-with-pgp-signatures.html
 >gpg2 --keyserver hkp://pool.sks-keyservers.net --send-keys D0DD6F80
