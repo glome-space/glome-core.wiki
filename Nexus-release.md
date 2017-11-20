@@ -1,18 +1,28 @@
-### Release
+## Release
+
+### Deploy snapshot artifacts into repository https://oss.sonatype.org/content/repositories/snapshots/space/glome/
+
 >mvn clean deploy
+
+### Prepare release
 
 >mvn versions:set -DnewVersion=1.0.1
 
+### Deploy release artifacts into the staging repository https://oss.sonatype.org/service/local/staging/deploy/maven2/space/glome/
+
 >mvn clean deploy -P release
+
+### Start new version
 
 >mvn versions:set -DnewVersion=1.0.1-SNAPSHOT
 
-Deploy snapshot artifacts into repository https://oss.sonatype.org/content/repositories/snapshots
+Download snapshot and release artifacts from group https://oss.sonatype.org/content/groups/public
 
-Deploy release artifacts into the staging repository https://oss.sonatype.org/service/local/staging/deploy/maven2
+Download snapshot, release and staged artifacts from staging group https://oss.sonatype.org/content/groups/staging
+
 
 Navigate to https://oss.sonatype.org/#stagingRepositories to close
 
-### Signature
+## Signature
 http://central.sonatype.org/pages/working-with-pgp-signatures.html
 >gpg2 --keyserver hkp://pool.sks-keyservers.net --send-keys D0DD6F80
